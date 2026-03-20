@@ -1,0 +1,4 @@
+{
+    "command": "npm run build",
+    "working_directory": "/home/kavia/workspace/code-generation/recipe-planner-and-management-system-335560-335576/recipe_frontend"
+}
